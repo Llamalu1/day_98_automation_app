@@ -1,0 +1,52 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+
+# ----------------------
+# Database
+# ----------------------
+*.db
+instance/
+
+# ----------------------
+# Project runtime folders
+# ----------------------
+downloads/processed/
+downloads/failed/
+downloads/inbox/
+
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+
+# ----------------------
+# macOS
+# ----------------------
+.DS_Store
+
+# ----------------------
+# PyCharm / IDE
+# ----------------------
+.idea/
+*.iml
+
+
+# ---------------------
+# OTHER
+#---------------------
+test.py
